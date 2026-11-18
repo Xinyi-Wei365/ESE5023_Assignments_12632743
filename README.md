@@ -18,7 +18,9 @@
 
 5\.代码逻辑正确，建议不要使用多重for循环，建议加上注释
 
-
-
 建议写代码时加上注释
 
+HW3 Comments from Yali 
+Total: 51/50
+
+Your report is very detailed. Good job! (+1p)
